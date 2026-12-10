@@ -1,15 +1,15 @@
 {
   "source": "kitco",
   "url": "https://www.kitco.com/charts/gold?nocache=1",
-  "bid": 3756.9,
-  "ask": 3758.9,
-  "change": -1.4,
-  "change_pct": -0.0373,
-  "low": 3736.1,
-  "high": 3785.1,
-  "stamp_unix": 1796797320,
-  "stamp_utc": "2026-12-09T06:22:00Z",
-  "stamp_ny": "2026-12-09 01:22 EST",
-  "fetched_utc": "2026-12-09T06:25:44Z",
-  "age_minutes_at_fetch": 3.7
+  "bid": 3798.9,
+  "ask": 3800.9,
+  "change": -32.8,
+  "change_pct": -0.856,
+  "low": 3717.1,
+  "high": 3854.2,
+  "stamp_unix": 1796878380,
+  "stamp_utc": "2026-12-10T04:53:00Z",
+  "stamp_ny": "2026-12-09 23:53 EST",
+  "fetched_utc": "2026-12-10T04:55:12Z",
+  "age_minutes_at_fetch": 2.2
 }
