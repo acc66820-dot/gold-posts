@@ -7,9 +7,9 @@
   "change_pct": 0.309,
   "low": 3635.8,
   "high": 3637.8,
-  "stamp_unix": 1798199160,
-  "stamp_utc": "2026-12-25T11:46:00Z",
-  "stamp_ny": "2026-12-25 06:46 EST",
-  "fetched_utc": "2026-12-25T11:50:44Z",
-  "age_minutes_at_fetch": 4.7
+  "stamp_unix": 1798283700,
+  "stamp_utc": "2026-12-26T11:15:00Z",
+  "stamp_ny": "2026-12-26 06:15 EST",
+  "fetched_utc": "2026-12-26T11:18:57Z",
+  "age_minutes_at_fetch": 4.0
 }
